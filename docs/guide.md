@@ -1,3 +1,3 @@
 # Guide
 
-Run the tool with the default settings.
+Run teh tool with the default settings.
